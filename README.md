@@ -17,12 +17,12 @@ It's written in TypeScript, against `@companion-module/base` v2.
 
 ## Download
 
-**[v1.0.6](https://github.com/stoatworks-labs/companion-module-animatem/releases/tag/v1.0.6)**
+**[v1.0.7](https://github.com/stoatworks-labs/companion-module-animatem/releases/tag/v1.0.7)**
 
 This release contains:
 
-- [`animatem-1.0.6.tgz`](https://github.com/stoatworks-labs/companion-module-animatem/releases/download/v1.0.6/animatem-1.0.6.tgz) — npm package, 24 KB
-- [`companion-module-animatem-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-animatem/releases/latest/download/companion-module-animatem-pkg.tgz) — npm package, 24 KB
+- [`animatem-1.0.7.tgz`](https://github.com/stoatworks-labs/companion-module-animatem/releases/download/v1.0.7/animatem-1.0.7.tgz) — npm package, 25 KB
+- [`companion-module-animatem-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-animatem/releases/latest/download/companion-module-animatem-pkg.tgz) — npm package, 25 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-animatem/releases](https://github.com/stoatworks-labs/companion-module-animatem/releases).
 
